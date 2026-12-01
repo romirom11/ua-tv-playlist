@@ -1458,6 +1458,14 @@
 "url": "https://tv7plus.com/hls/tv7_site.m3u8"
 },
 {
+"name": "TV7 Kharkiv (576p)",
+"tvg_id": "TV7Kharkiv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "Entertainment",
+"url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
+},
+{
 "name": "TV-4 (720p) [Geo-blocked]",
 "tvg_id": "TV4.ua@SD",
 "ua": null,

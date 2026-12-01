@@ -938,7 +938,9 @@ https://stream.ztv.zp.ua/hls/live.m3u8
 http://91.228.35.249:8001/1:0:1:72:2FA8:13E:820000:0:0:0
 #EXTINF:-1 tvg-id="MEGOGOSport.ua" tvg-name="MEGOGOSport.ua-d549b173" tvg-chno="222" group-title="Нові",MEGOGO Sport
 http://5.188.159.128:8070/megogo_sport/index.m3u8
-#EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="223" group-title="Нові",Lugansk 24
+#EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-name="TV7Kharkiv.ua-906d28af" tvg-chno="223" group-title="Нові",TV7 Kharkiv
+https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
+#EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="224" group-title="Нові",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
-#EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="224" group-title="Нові",ICTV Serialy
+#EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="225" group-title="Нові",ICTV Serialy
 http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
