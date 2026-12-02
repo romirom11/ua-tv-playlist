@@ -978,6 +978,14 @@
 "url": "https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u8"
 },
 {
+"name": "PravdaTUT Lviv",
+"tvg_id": "PravdaTUTLviv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "Undefined",
+"url": "http://138.201.201.47//playlist.php?id=pravda_lviv"
+},
+{
 "name": "Prokino (360p)",
 "tvg_id": "Prokino.ua@SD",
 "ua": null,

@@ -1696,6 +1696,14 @@
 "ref": null,
 "group": "",
 "url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
+},
+{
+"name": "PravdaTUT Lviv",
+"tvg_id": "PravdaTUTLviv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47//playlist.php?id=pravda_lviv"
 }
 ]
 }
