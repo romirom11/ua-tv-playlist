@@ -146,6 +146,14 @@
 "url": "https://avers.pp.ua/hls/efir.m3u8"
 },
 {
+"name": "Avtoradio Ukraine",
+"tvg_id": "AvtoradioUkraine.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "Auto",
+"url": "http://138.201.201.47//playlist.php?id=avtoradio_fm"
+},
+{
 "name": "Balta TV (768p)",
 "tvg_id": "BaltaTV.ua@SD",
 "ua": null,
@@ -264,38 +272,6 @@
 "ref": null,
 "group": "News",
 "url": "http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8"
-},
-{
-"name": "Cine+",
-"tvg_id": "CinePlus.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Movies",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR"
-},
-{
-"name": "Cine+ Hit",
-"tvg_id": "CinePlusHit.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Movies",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw=="
-},
-{
-"name": "Cine+ Kids (576p)",
-"tvg_id": "CinePlusKids.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Kids",
-"url": "http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8"
-},
-{
-"name": "Cine+ Legend",
-"tvg_id": "CinePlusLegend.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Movies",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ=="
 },
 {
 "name": "Continent E (1080p)",
@@ -1116,7 +1092,7 @@
 {
 "name": "PravdaTUT Lviv",
 "tvg_id": "PravdaTUTLviv.ua@SD",
-"ua": null,
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
 "ref": null,
 "group": "Undefined",
 "url": "http://138.201.201.47//playlist.php?id=pravda_lviv"
@@ -1160,14 +1136,6 @@
 "ref": null,
 "group": "Entertainment",
 "url": "http://stream.mcquack.net/464/index.m3u8"
-},
-{
-"name": "RAZ 3 (720p)",
-"tvg_id": "RAZ3.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Undefined",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3"
 },
 {
 "name": "Renome TV (576p)",
@@ -1256,14 +1224,6 @@
 "ref": null,
 "group": "Entertainment",
 "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8"
-},
-{
-"name": "Sonce+",
-"tvg_id": "SoncePlus.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Entertainment",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn"
 },
 {
 "name": "Sport 1 (Ukraine) (576p)",
@@ -1498,6 +1458,14 @@
 "url": "http://stream.mcquack.net/466/index.m3u8"
 },
 {
+"name": "U Travel",
+"tvg_id": "UTravel.ua@SD",
+"ua": null,
+"ref": null,
+"group": "Travel",
+"url": "http://194.213.121.1:4321/udp/228.0.0.42:1234"
+},
+{
 "name": "UA Music (1080p)",
 "tvg_id": "UAMusic.ua@HD",
 "ua": null,
@@ -1536,62 +1504,6 @@
 "ref": null,
 "group": "Undefined",
 "url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8"
-},
-{
-"name": "Viasat History (Ukraine)",
-"tvg_id": "ViasatHistory.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Documentary",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ=="
-},
-{
-"name": "Viasat Kino (Ukraine) (576p)",
-"tvg_id": "ViasatKino.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Movies",
-"url": "http://dtv.vol.net.ua/Viasat_Kino/index.m3u8"
-},
-{
-"name": "Viasat Kino Action (576p)",
-"tvg_id": "ViasatKinoAction.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Movies",
-"url": "http://dtv.vol.net.ua/Viasat_Kino_Action_HD/index.m3u8"
-},
-{
-"name": "Viasat Kino Comedy",
-"tvg_id": "ViasatKinoComedy.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Comedy;Movies",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ=="
-},
-{
-"name": "Viasat Kino World",
-"tvg_id": "ViasatKinoWorld.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Movies",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ=="
-},
-{
-"name": "Viasat Nature (Ukraine)",
-"tvg_id": "ViasatNature.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Undefined",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw=="
-},
-{
-"name": "Viasat Serial",
-"tvg_id": "ViasatSerial.ua@HD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
-"ref": "http://live.tvstitch.com/",
-"group": "Movies;Series",
-"url": "http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw=="
 },
 {
 "name": "Z (1080p)",

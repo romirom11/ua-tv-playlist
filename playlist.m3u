@@ -307,64 +307,28 @@ http://stream.mcquack.net/259/index.m3u8
 http://cdnua05.hls.tv/923/hls/8743361621b245838bee193c9ec28322/4837/stream.m3u8
 #EXTINF:-1 tvg-id="4ever-drama" tvg-name="4ever-drama-38ab2aa0" tvg-chno="63" tvg-logo="https://iptvx.one/picons/4ever-drama.png" group-title="Кіно",4ever Drama
 http://stream.mcquack.net/260/index.m3u8
-#EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-26e6be21" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
-http://dtv.vol.net.ua/Viasat_Kino/index.m3u8
-#EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-5acf476c" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Kino
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=104&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ni90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5NzA2MyZzdD1IMENxaGExNldkUTV0YWFSaW04QWlR
-#EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-bb451e02" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",Viasat Kino
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c9a3519e" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-b5c2e377" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
 http://cdnua05.hls.tv/538/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
-#EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-c416c831" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно",Viasat Kino Action
-http://dtv.vol.net.ua/Viasat_Kino_Action_HD/index.m3u8
-#EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-59c06e99" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Kino Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=105&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ny90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5OTA0MiZzdD1tVWRSQVFvbDY4SHVMTEc2MENpeTFn
 #EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-aa7d3510" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно",Viasat Kino Action
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/308/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-ef694a7a" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно",Viasat Kino Action
 http://cdnua05.hls.tv/535/hls/8743361621b245838bee193c9ec28322/308/stream.m3u8
-#EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-354abfa1" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Kino Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==
 #EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-4ef41137" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно",Viasat Kino Comedy
 http://ukr.ukrainske.tv/493/video.m3u8
 #EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-15a1e366" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно",Viasat Kino Comedy
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/309/stream.m3u8
 #EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-5401b0e6" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно",Viasat Kino Comedy
 http://cdnua05.hls.tv/537/hls/8743361621b245838bee193c9ec28322/309/stream.m3u8
-#EXTINF:-1 tvg-id="tv1000-worldkino" tvg-name="tv1000-worldkino-fe3ff114" tvg-chno="67" tvg-logo="https://iptvx.one/picons/tv1000-worldkino.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Kino World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==
 #EXTINF:-1 tvg-id="tv1000-worldkino" tvg-name="tv1000-worldkino-a58fc41c" tvg-chno="67" tvg-logo="https://iptvx.one/picons/tv1000-worldkino.png" group-title="Кіно",Viasat Kino World
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/4816/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-worldkino" tvg-name="tv1000-worldkino-a4993ddf" tvg-chno="67" tvg-logo="https://iptvx.one/picons/tv1000-worldkino.png" group-title="Кіно",Viasat Kino World
 http://cdnua05.hls.tv/948/hls/8743361621b245838bee193c9ec28322/4816/stream.m3u8
-#EXTINF:-1 tvg-id="cine-plus" tvg-name="cine-plus-4dd3c66f" tvg-chno="68" tvg-logo="https://iptvx.one/picons/cine-plus.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Cine+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR
 #EXTINF:-1 tvg-id="cine-plus" tvg-name="cine-plus-d62aa466" tvg-chno="68" tvg-logo="https://iptvx.one/picons/cine-plus.png" group-title="Кіно",Cine+
 http://cdnua05.hls.tv/929/hls/8743361621b245838bee193c9ec28322/4846/stream.m3u8
 #EXTINF:-1 tvg-id="cine-plus" tvg-name="cine-plus-0fcca0ff" tvg-chno="68" tvg-logo="https://iptvx.one/picons/cine-plus.png" group-title="Кіно",Cine+
 http://cdnua05.hls.tv/932/hls/8743361621b245838bee193c9ec28322/4846/stream.m3u8
-#EXTINF:-1 tvg-id="cine-plus-hit-hd" tvg-name="cine-plus-hit-hd-89f6e8c9" tvg-chno="69" tvg-logo="https://iptvx.one/picons/cine-plus-hit-hd.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Cine+ Hit
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw==
-#EXTINF:-1 tvg-id="cine-plus-ledend" tvg-name="cine-plus-ledend-1d9ac61d" tvg-chno="70" tvg-logo="https://iptvx.one/picons/cine-plus-ledend.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Cine+ Legend
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ==
 #EXTINF:-1 tvg-id="cine-plus-ledend" tvg-name="cine-plus-ledend-af5eb6d0" tvg-chno="70" tvg-logo="https://iptvx.one/picons/cine-plus-ledend.png" group-title="Кіно",Cine+ Legend
 http://193.27.209.122/cine_plus_legend/index.m3u8
 #EXTINF:-1 tvg-id="hollywood" tvg-name="hollywood-822c0d5f" tvg-chno="71" tvg-logo="https://iptvx.one/picons/hollywood.png" group-title="Кіно",Hollywood
@@ -406,19 +370,11 @@ http://stream.mcquack.net/466/index.m3u8
 http://stream.mcquack.net/341/index.m3u8
 #EXTINF:-1 tvg-id="unian-serial" tvg-name="unian-serial-dee9d8ab" tvg-chno="80" group-title="Серіали",УНІАН Серіал
 http://94.130.32.80/UNIANSerial/index.m3u8?token=Home
-#EXTINF:-1 tvg-id="viasat-serial" tvg-name="viasat-serial-2d7139d6" tvg-chno="81" tvg-logo="https://iptvx.one/picons/viasat-serial.png" group-title="Серіали" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Serial
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==
 #EXTINF:-1 tvg-id="sonce-ua" tvg-name="sonce-ua-78f83cfc" tvg-chno="82" tvg-logo="https://iptvx.one/picons/sonce-ua.png" group-title="Серіали" http-user-agent="curl/8.16.0",Сонце
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
 #EXTINF:-1 tvg-id="sonce-ua" tvg-name="sonce-ua-bb55df7e" tvg-chno="82" tvg-logo="https://iptvx.one/picons/sonce-ua.png" group-title="Серіали",Сонце
 https://tva.in.ua/live/sonce.m3u8
-#EXTINF:-1 tvg-id="sonce-plus-ua" tvg-name="sonce-plus-ua-521ca0e4" tvg-chno="83" tvg-logo="https://iptvx.one/picons/sonce-plus-ua.png" group-title="Серіали" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Сонце+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn
 #EXTINF:-1 tvg-id="islandiya" tvg-name="islandiya-97ea2fcf" tvg-chno="84" tvg-logo="https://iptvx.one/picons/islandiya.png" group-title="Серіали",Ісландія
 https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="lale" tvg-name="lale-a7766581" tvg-chno="85" tvg-logo="https://iptvx.one/picons/lale.png" group-title="Серіали" http-user-agent="curl/8.16.0",Lale
@@ -428,10 +384,6 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 http://stream.mcquack.net/463/index.m3u8
 #EXTINF:-1 tvg-id="raz2" tvg-name="raz2-8e5837c9" tvg-chno="87" tvg-logo="https://iptvx.one/picons/raz2.png" group-title="Серіали",RAZ 2
 http://stream.mcquack.net/464/index.m3u8
-#EXTINF:-1 tvg-id="kvartal-tv" tvg-name="kvartal-tv-b812e88f" tvg-chno="88" tvg-logo="https://iptvx.one/picons/kvartal-tv.png" group-title="Серіали" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",RAZ 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3
 #EXTINF:-1 tvg-id="kvartal-tv" tvg-name="kvartal-tv-cb607bd1" tvg-chno="88" tvg-logo="https://iptvx.one/picons/kvartal-tv.png" group-title="Серіали",RAZ 3
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="kvartal-tv" tvg-name="kvartal-tv-1b152c03" tvg-chno="88" tvg-logo="https://iptvx.one/picons/kvartal-tv.png" group-title="Серіали",RAZ 3
@@ -490,30 +442,18 @@ http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMt
 http://stream.mcquack.net/435/index.m3u8
 #EXTINF:-1 tvg-id="kultura-ua" tvg-name="kultura-ua-3d16c929" tvg-chno="106" tvg-logo="https://iptvx.one/picons/kultura-ua.png" group-title="Пізнавальні",Суспільне Культура
 https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8
-#EXTINF:-1 tvg-id="viasat-history" tvg-name="viasat-history-73e1c032" tvg-chno="107" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Пізнавальні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat History
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ==
 #EXTINF:-1 tvg-id="viasat-history" tvg-name="viasat-history-1b7e5884" tvg-chno="107" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Пізнавальні",Viasat History
 http://158.101.222.193:88/georgia_play.php?id=viasathist
 #EXTINF:-1 tvg-id="viasat-history" tvg-name="viasat-history-0a72fefe" tvg-chno="107" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Пізнавальні",Viasat History
 https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-fc5fce73" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
-#EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-7b571e38" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Explore
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=79&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMyOTgmc3Q9eWVMNVRuX0tiUlAwVWd0UjctYTBMZw==
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-ed341a9d" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://158.101.222.193:88/georgia_play.php?id=viasatexp
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-c832315c" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://iptv.prosto.tv:7000/ch85/video.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-325bfbe8" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-94185bc9" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Viasat Nature
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw==
 #EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-316c26aa" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні",Viasat Nature
 http://158.101.222.193:88/georgia_play.php?id=viasatnat
 #EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-20d888fb" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні",Viasat Nature
@@ -579,6 +519,8 @@ http://cdnua05.hls.tv/0538/hls/8743361621b245838bee193c9ec28322/4886/stream.m3u8
 #EXTINF:-1 tvg-id="chemodan" tvg-name="chemodan-aee980c9" tvg-chno="124" tvg-logo="https://iptvx.one/picons/chemodan.png" group-title="Хобі та подорожі" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Чемодан TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/399/index.m3u8
+#EXTINF:-1 tvg-id="utravel" tvg-name="utravel-edde13d9" tvg-chno="125" tvg-logo="https://iptvx.one/picons/utravel.png" group-title="Хобі та подорожі",U Travel
+http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="1auto" tvg-name="1auto-72bf3113" tvg-chno="126" tvg-logo="https://iptvx.one/picons/1auto.png" group-title="Хобі та подорожі" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Перший автомобільний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/404/index.m3u8
@@ -643,12 +585,6 @@ http://2.57.217.85:8000/play/a08g/index.m3u8
 http://iptv.prosto.tv:7000/ch72/video.m3u8
 #EXTINF:-1 tvg-id="niki-junior" tvg-name="niki-junior-f0c7a480" tvg-chno="135" tvg-logo="https://iptvx.one/picons/niki-junior.png" group-title="Дитячі",Niki Junior
 http://iptv.prosto.tv:7000/ch76/video.m3u8
-#EXTINF:-1 tvg-id="cine-plus-kids" tvg-name="cine-plus-kids-bac82249" tvg-chno="136" tvg-logo="https://iptvx.one/picons/cine-plus-kids.png" group-title="Дитячі",Cine+ Kids
-http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8
-#EXTINF:-1 tvg-id="cine-plus-kids" tvg-name="cine-plus-kids-d14cb51d" tvg-chno="136" tvg-logo="https://iptvx.one/picons/cine-plus-kids.png" group-title="Дитячі" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",Cine+ Kids
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=540&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ==
 #EXTINF:-1 tvg-id="kus-kus" tvg-name="kus-kus-38a36844" tvg-chno="137" tvg-logo="https://iptvx.one/picons/kus-kus.png" group-title="Дитячі",Кус-Кус
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="kus-kus" tvg-name="kus-kus-a04bd67b" tvg-chno="137" tvg-logo="https://iptvx.one/picons/kus-kus.png" group-title="Дитячі",Кус-Кус
@@ -940,9 +876,13 @@ http://91.228.35.249:8001/1:0:1:72:2FA8:13E:820000:0:0:0
 http://5.188.159.128:8070/megogo_sport/index.m3u8
 #EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-name="TV7Kharkiv.ua-906d28af" tvg-chno="223" group-title="Нові",TV7 Kharkiv
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
-#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUTLviv.ua-e5284903" tvg-chno="224" group-title="Нові",PravdaTUT Lviv
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUTLviv.ua-e5284903" tvg-chno="224" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",PravdaTUT Lviv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=pravda_lviv
-#EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="225" group-title="Нові",Lugansk 24
+#EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="AvtoradioUkraine.ua-4a8a9324" tvg-chno="225" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Avtoradio Ukraine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47//playlist.php?id=avtoradio_fm
+#EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="226" group-title="Нові",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
-#EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="226" group-title="Нові",ICTV Serialy
+#EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="227" group-title="Нові",ICTV Serialy
 http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
