@@ -1506,6 +1506,38 @@
 "url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8"
 },
 {
+"name": "Viasat Kino (Ukraine)",
+"tvg_id": "ViasatKino.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "Movies",
+"url": "http://138.201.201.47/playlist.php?id=viasat_kino"
+},
+{
+"name": "Viasat Kino Action",
+"tvg_id": "ViasatKinoAction.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "Movies",
+"url": "http://138.201.201.47/playlist.php?id=viasat_action"
+},
+{
+"name": "Viasat Kino Comedy",
+"tvg_id": "ViasatKinoComedy.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "Comedy;Movies",
+"url": "http://138.201.201.47/playlist.php?id=viasat_comedy"
+},
+{
+"name": "Viasat Kino World",
+"tvg_id": "ViasatKinoWorld.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "Movies",
+"url": "http://138.201.201.47/playlist.php?id=viasat_world"
+},
+{
 "name": "Z (1080p)",
 "tvg_id": "Z.ua@SD",
 "ua": null,

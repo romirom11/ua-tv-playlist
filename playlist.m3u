@@ -250,12 +250,8 @@ http://cdnua05.hls.tv/947/hls/8743361621b245838bee193c9ec28322/4807/stream.m3u8
 http://stream.mcquack.net/313/index.m3u8
 #EXTINF:-1 tvg-id="setanta-sports" tvg-name="setanta-sports-2104909b" tvg-chno="49" tvg-logo="https://iptvx.one/picons/setanta-sports.png" group-title="Спорт",Setanta Sports 1
 http://vod.splay.uz/live_splay/original/Setanta1HD/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="setanta-sports" tvg-name="setanta-sports-525aaf4a" tvg-chno="49" tvg-logo="https://iptvx.one/picons/setanta-sports.png" group-title="Спорт",Setanta Sports 1
-https://stream8.cinerama.uz/1263/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="setanta-sports-2" tvg-name="setanta-sports-2-ac30bb8a" tvg-chno="50" group-title="Спорт",Setanta Sports 2
 http://vod.splay.uz/live_splay/original/Setanta2HD/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="setanta-sports-2" tvg-name="setanta-sports-2-628601fb" tvg-chno="50" group-title="Спорт",Setanta Sports 2
-https://stream8.cinerama.uz/1264/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kino-1" tvg-name="kino-1-32ac968d" tvg-chno="51" tvg-logo="https://iptvx.one/picons/kino-1.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Kino 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/395/index.m3u8
@@ -307,20 +303,32 @@ http://stream.mcquack.net/259/index.m3u8
 http://cdnua05.hls.tv/923/hls/8743361621b245838bee193c9ec28322/4837/stream.m3u8
 #EXTINF:-1 tvg-id="4ever-drama" tvg-name="4ever-drama-38ab2aa0" tvg-chno="63" tvg-logo="https://iptvx.one/picons/4ever-drama.png" group-title="Кіно",4ever Drama
 http://stream.mcquack.net/260/index.m3u8
+#EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c40984de" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Viasat Kino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c9a3519e" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-b5c2e377" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
 http://cdnua05.hls.tv/538/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
+#EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-e9555284" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Viasat Kino Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-aa7d3510" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно",Viasat Kino Action
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/308/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-action-cee" tvg-name="tv1000-action-cee-ef694a7a" tvg-chno="65" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" group-title="Кіно",Viasat Kino Action
 http://cdnua05.hls.tv/535/hls/8743361621b245838bee193c9ec28322/308/stream.m3u8
+#EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-e66a2493" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Viasat Kino Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-4ef41137" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно",Viasat Kino Comedy
 http://ukr.ukrainske.tv/493/video.m3u8
 #EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-15a1e366" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно",Viasat Kino Comedy
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/309/stream.m3u8
 #EXTINF:-1 tvg-id="vip-comedy-cee" tvg-name="vip-comedy-cee-5401b0e6" tvg-chno="66" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" group-title="Кіно",Viasat Kino Comedy
 http://cdnua05.hls.tv/537/hls/8743361621b245838bee193c9ec28322/309/stream.m3u8
+#EXTINF:-1 tvg-id="tv1000-worldkino" tvg-name="tv1000-worldkino-81b3dbd7" tvg-chno="67" tvg-logo="https://iptvx.one/picons/tv1000-worldkino.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Viasat Kino World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="tv1000-worldkino" tvg-name="tv1000-worldkino-a58fc41c" tvg-chno="67" tvg-logo="https://iptvx.one/picons/tv1000-worldkino.png" group-title="Кіно",Viasat Kino World
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/4816/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-worldkino" tvg-name="tv1000-worldkino-a4993ddf" tvg-chno="67" tvg-logo="https://iptvx.one/picons/tv1000-worldkino.png" group-title="Кіно",Viasat Kino World
@@ -444,29 +452,21 @@ http://stream.mcquack.net/435/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8
 #EXTINF:-1 tvg-id="viasat-history" tvg-name="viasat-history-1b7e5884" tvg-chno="107" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Пізнавальні",Viasat History
 http://158.101.222.193:88/georgia_play.php?id=viasathist
-#EXTINF:-1 tvg-id="viasat-history" tvg-name="viasat-history-0a72fefe" tvg-chno="107" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Пізнавальні",Viasat History
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-fc5fce73" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-ed341a9d" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://158.101.222.193:88/georgia_play.php?id=viasatexp
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-c832315c" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://iptv.prosto.tv:7000/ch85/video.m3u8
-#EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-325bfbe8" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
-https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-316c26aa" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні",Viasat Nature
 http://158.101.222.193:88/georgia_play.php?id=viasatnat
 #EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-20d888fb" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні",Viasat Nature
 http://iptv.prosto.tv:7000/ch84/video.m3u8
-#EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-6aed16a2" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні",Viasat Nature
-https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="nat-geo-wild-pl" tvg-name="nat-geo-wild-pl-6ac92b06" tvg-chno="110" tvg-logo="https://iptvx.one/picons/nat-geo-wild-pl.png" group-title="Пізнавальні",National Geographic Wild
 http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 #EXTINF:-1 tvg-id="nat-geo-wild-pl" tvg-name="nat-geo-wild-pl-581f289d" tvg-chno="110" tvg-logo="https://iptvx.one/picons/nat-geo-wild-pl.png" group-title="Пізнавальні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://46.32.176.50/natgeowild/index.m3u8
-#EXTINF:-1 tvg-id="nat-geo-wild-pl" tvg-name="nat-geo-wild-pl-98f57442" tvg-chno="110" tvg-logo="https://iptvx.one/picons/nat-geo-wild-pl.png" group-title="Пізнавальні",National Geographic Wild
-https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="history" tvg-name="history-400b1d75" tvg-chno="111" group-title="Пізнавальні",History
 http://dtv.vol.net.ua/History_HD/index.m3u8
 #EXTINF:-1 tvg-id="history-2" tvg-name="history-2-7eca1084" tvg-chno="112" group-title="Пізнавальні",History 2

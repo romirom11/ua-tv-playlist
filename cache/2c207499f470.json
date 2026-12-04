@@ -1576,6 +1576,38 @@
 "ref": null,
 "group": "",
 "url": "http://194.213.121.1:4321/udp/228.0.0.42:1234"
+},
+{
+"name": "Viasat Kino",
+"tvg_id": "ViasatKino.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_kino"
+},
+{
+"name": "Viasat Kino Action",
+"tvg_id": "ViasatKinoAction.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_action"
+},
+{
+"name": "Viasat Kino Comedy",
+"tvg_id": "ViasatKinoComedy.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_comedy"
+},
+{
+"name": "Viasat Kino World",
+"tvg_id": "ViasatKinoWorld.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_world"
 }
 ]
 }
