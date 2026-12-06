@@ -191,9 +191,8 @@ http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 rtmp://95.67.11.153/klive/stream
 #EXTINF:-1 tvg-id="priamyj" tvg-name="priamyj-c12b3bdd" tvg-chno="32" tvg-logo="https://iptvx.one/picons/priamyj.png" group-title="Новини",Прямий
 https://ext.cdn.nashnet.tv/228.0.0.122/index.m3u8
-#EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-name="suspilne-sport-ua-efbfa4ae" tvg-chno="33" tvg-logo="https://iptvx.one/picons/suspilne-sport-ua.png" group-title="Спорт" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Суспільне Спорт
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/444/index.m3u8
+#EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-name="suspilne-sport-ua-9ca43a37" tvg-chno="33" tvg-logo="https://iptvx.one/picons/suspilne-sport-ua.png" group-title="Спорт",Суспільне Спорт
+https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-name="suspilne-sport-ua-47e057db" tvg-chno="33" tvg-logo="https://iptvx.one/picons/suspilne-sport-ua.png" group-title="Спорт",Суспільне Спорт
 http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 #EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-name="suspilne-sport-ua-ba13e436" tvg-chno="33" tvg-logo="https://iptvx.one/picons/suspilne-sport-ua.png" group-title="Спорт",Суспільне Спорт
@@ -446,6 +445,8 @@ https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA==
+#EXTINF:-1 tvg-id="kultura-ua" tvg-name="kultura-ua-69834899" tvg-chno="106" tvg-logo="https://iptvx.one/picons/kultura-ua.png" group-title="Пізнавальні",Суспільне Культура
+https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="kultura-ua" tvg-name="kultura-ua-a3885c37" tvg-chno="106" tvg-logo="https://iptvx.one/picons/kultura-ua.png" group-title="Пізнавальні",Суспільне Культура
 http://stream.mcquack.net/435/index.m3u8
 #EXTINF:-1 tvg-id="kultura-ua" tvg-name="kultura-ua-3d16c929" tvg-chno="106" tvg-logo="https://iptvx.one/picons/kultura-ua.png" group-title="Пізнавальні",Суспільне Культура
@@ -655,15 +656,19 @@ http://stream.mcquack.net/244/index.m3u8
 https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="atr-ua" tvg-name="atr-ua-462ac710" tvg-chno="154" tvg-logo="https://iptvx.one/picons/atr-ua.png" group-title="Регіональні",ATR
 https://ext.cdn.nashnet.tv/228.0.0.49/index.m3u8
+#EXTINF:-1 tvg-id="ua-kyiv" tvg-name="ua-kyiv-3153752e" tvg-chno="155" tvg-logo="https://iptvx.one/picons/ua-kyiv.png" group-title="Регіональні",Суспільне Київ
+https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-kyiv" tvg-name="ua-kyiv-d92643d2" tvg-chno="155" tvg-logo="https://iptvx.one/picons/ua-kyiv.png" group-title="Регіональні",Суспільне Київ
 https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
 #EXTINF:-1 tvg-id="ua-kyiv" tvg-name="ua-kyiv-984909c9" tvg-chno="155" tvg-logo="https://iptvx.one/picons/ua-kyiv.png" group-title="Регіональні",Суспільне Київ
 https://ext.cdn.nashnet.tv/228.0.0.41/index.m3u8
-#EXTINF:-1 tvg-id="ua-krym" tvg-name="ua-krym-18f30a7f" tvg-chno="156" tvg-logo="https://iptvx.one/picons/ua-krym.png" group-title="Регіональні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Суспільне Крим
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
+#EXTINF:-1 tvg-id="ua-krym" tvg-name="ua-krym-e55a1fdb" tvg-chno="156" tvg-logo="https://iptvx.one/picons/ua-krym.png" group-title="Регіональні",Суспільне Крим
+https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-krym" tvg-name="ua-krym-8e0d4e74" tvg-chno="156" tvg-logo="https://iptvx.one/picons/ua-krym.png" group-title="Регіональні",Суспільне Крим
 https://ext.cdn.nashnet.tv/228.0.0.71/index.m3u8
+#EXTINF:-1 tvg-id="ua-donbas" tvg-name="ua-donbas-78a5858b" tvg-chno="157" tvg-logo="https://iptvx.one/picons/ua-donbas.png" group-title="Регіональні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Суспільне Донбас
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-id="pershy-zaxidny" tvg-name="pershy-zaxidny-c0c9ad81" tvg-chno="158" tvg-logo="https://iptvx.one/picons/pershy-zaxidny.png" group-title="Регіональні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Перший Західний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/246/index.m3u8
@@ -827,36 +832,68 @@ http://radio.nrcu.gov.ua:8000/tysafm-mp3
 https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8
 #EXTINF:-1 tvg-id="tv7" tvg-name="tv7-3d0f80a3" tvg-chno="199" group-title="Регіональні",TV7+
 https://tv7plus.com/hls/tv7_site.m3u8
+#EXTINF:-1 tvg-id="ua-vynnyca" tvg-name="ua-vynnyca-6d2e5a6d" tvg-chno="200" tvg-logo="https://iptvx.one/picons/ua-vynnyca.png" group-title="Регіональні",Суспільне Вінниця
+https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-vynnyca" tvg-name="ua-vynnyca-1b8409cc" tvg-chno="200" tvg-logo="https://iptvx.one/picons/ua-vynnyca.png" group-title="Регіональні",Суспільне Вінниця
 http://cdnua05.hls.tv/649/hls/f62d71219200da4130d13b21d23fb23c/4785/stream.m3u8
+#EXTINF:-1 tvg-id="51kanal" tvg-name="51kanal-ccc51eca" tvg-chno="201" tvg-logo="https://iptvx.one/picons/ua-dnipro.png" group-title="Регіональні",Суспільне Дніпро
+https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="51kanal" tvg-name="51kanal-06decf13" tvg-chno="201" tvg-logo="https://iptvx.one/picons/ua-dnipro.png" group-title="Регіональні",Суспільне Дніпро
 http://cdnua05.hls.tv/648/hls/f62d71219200da4130d13b21d23fb23c/4786/stream.m3u8
+#EXTINF:-1 tvg-id="ua-zhitomir" tvg-name="ua-zhitomir-2928de3d" tvg-chno="202" tvg-logo="https://iptvx.one/picons/ua-zhitomir.png" group-title="Регіональні",Суспільне Житомир
+https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-zhitomir" tvg-name="ua-zhitomir-6a18415c" tvg-chno="202" tvg-logo="https://iptvx.one/picons/ua-zhitomir.png" group-title="Регіональні",Суспільне Житомир
 http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4787/stream.m3u8
+#EXTINF:-1 tvg-id="ua-kropyvnycky" tvg-name="ua-kropyvnycky-f07c2062" tvg-chno="203" tvg-logo="https://iptvx.one/picons/ua-kropyvnycky.png" group-title="Регіональні",Суспільне Кропивницький
+https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-kropyvnycky" tvg-name="ua-kropyvnycky-dc4e40ba" tvg-chno="203" tvg-logo="https://iptvx.one/picons/ua-kropyvnycky.png" group-title="Регіональні",Суспільне Кропивницький
 http://cdnua05.hls.tv/650/hls/f62d71219200da4130d13b21d23fb23c/4788/stream.m3u8
+#EXTINF:-1 tvg-id="ua-lviv" tvg-name="ua-lviv-ccbcd8bb" tvg-chno="204" tvg-logo="https://iptvx.one/picons/ua-lviv.png" group-title="Регіональні",Суспільне Львів
+https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-lviv" tvg-name="ua-lviv-c8b79590" tvg-chno="204" tvg-logo="https://iptvx.one/picons/ua-lviv.png" group-title="Регіональні",Суспільне Львів
 http://cdnua05.hls.tv/645/hls/f62d71219200da4130d13b21d23fb23c/4794/stream.m3u8
+#EXTINF:-1 tvg-id="ua-volyn" tvg-name="ua-volyn-e9e8c103" tvg-chno="205" tvg-logo="https://iptvx.one/picons/ua-volyn.png" group-title="Регіональні",Суспільне Луцьк
+https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-volyn" tvg-name="ua-volyn-2b2849cf" tvg-chno="205" tvg-logo="https://iptvx.one/picons/ua-volyn.png" group-title="Регіональні",Суспільне Луцьк
 http://193.107.168.98:7006/play/508/index.m3u8
+#EXTINF:-1 tvg-id="ua-odesa" tvg-name="ua-odesa-650ca244" tvg-chno="206" tvg-logo="https://iptvx.one/picons/ua-odesa.png" group-title="Регіональні",Суспільне Одеса
+https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-odesa" tvg-name="ua-odesa-04ccd603" tvg-chno="206" tvg-logo="https://iptvx.one/picons/ua-odesa.png" group-title="Регіональні",Суспільне Одеса
 http://cdnua05.hls.tv/653/hls/f62d71219200da4130d13b21d23fb23c/4833/stream.m3u8
+#EXTINF:-1 tvg-id="ua-poltava" tvg-name="ua-poltava-6666ea5e" tvg-chno="207" tvg-logo="https://iptvx.one/picons/ua-poltava.png" group-title="Регіональні",Суспільне Полтава
+https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-poltava" tvg-name="ua-poltava-edf931e1" tvg-chno="207" tvg-logo="https://iptvx.one/picons/ua-poltava.png" group-title="Регіональні",Суспільне Полтава
 http://cdnua05.hls.tv/646/hls/f62d71219200da4130d13b21d23fb23c/4796/stream.m3u8
+#EXTINF:-1 tvg-id="ua-rivne" tvg-name="ua-rivne-c2d76b52" tvg-chno="208" tvg-logo="https://iptvx.one/picons/ua-rivne.png" group-title="Регіональні",Суспільне Рівне
+https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-rivne" tvg-name="ua-rivne-9c4d7583" tvg-chno="208" tvg-logo="https://iptvx.one/picons/ua-rivne.png" group-title="Регіональні",Суспільне Рівне
 http://cdnua05.hls.tv/648/hls/f62d71219200da4130d13b21d23fb23c/4797/stream.m3u8
+#EXTINF:-1 tvg-id="ua-sumy" tvg-name="ua-sumy-1a33c318" tvg-chno="209" tvg-logo="https://iptvx.one/picons/ua-sumy.png" group-title="Регіональні",Суспільне Суми
+https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-sumy" tvg-name="ua-sumy-91cde021" tvg-chno="209" tvg-logo="https://iptvx.one/picons/ua-sumy.png" group-title="Регіональні",Суспільне Суми
 http://cdnua05.hls.tv/630/hls/f62d71219200da4130d13b21d23fb23c/4798/stream.m3u8
+#EXTINF:-1 tvg-id="ua-ternopil" tvg-name="ua-ternopil-dc03654c" tvg-chno="210" tvg-logo="https://iptvx.one/picons/ua-ternopil.png" group-title="Регіональні",Суспільне Тернопіль
+https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-ternopil" tvg-name="ua-ternopil-c1f35623" tvg-chno="210" tvg-logo="https://iptvx.one/picons/ua-ternopil.png" group-title="Регіональні",Суспільне Тернопіль
 http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4789/stream.m3u8
+#EXTINF:-1 tvg-id="ua-xarkiv" tvg-name="ua-xarkiv-078f96a4" tvg-chno="211" tvg-logo="https://iptvx.one/picons/ua-xarkiv.png" group-title="Регіональні",Суспільне Харків
+https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-xarkiv" tvg-name="ua-xarkiv-ef31c15a" tvg-chno="211" tvg-logo="https://iptvx.one/picons/ua-xarkiv.png" group-title="Регіональні",Суспільне Харків
 http://cdnua05.hls.tv/631/hls/f62d71219200da4130d13b21d23fb23c/4799/stream.m3u8
+#EXTINF:-1 tvg-id="ua-xerson" tvg-name="ua-xerson-3c461cbf" tvg-chno="212" tvg-logo="https://iptvx.one/picons/ua-xerson.png" group-title="Регіональні",Суспільне Херсон
+https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-xerson" tvg-name="ua-xerson-9119cf4f" tvg-chno="212" tvg-logo="https://iptvx.one/picons/ua-xerson.png" group-title="Регіональні",Суспільне Херсон
 http://cdnua05.hls.tv/633/hls/f62d71219200da4130d13b21d23fb23c/4801/stream.m3u8
+#EXTINF:-1 tvg-id="ua-podilla" tvg-name="ua-podilla-09221667" tvg-chno="213" tvg-logo="https://iptvx.one/picons/ua-podilla.png" group-title="Регіональні",Суспільне Хмельницький
+https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-podilla" tvg-name="ua-podilla-3a718edd" tvg-chno="213" tvg-logo="https://iptvx.one/picons/ua-podilla.png" group-title="Регіональні",Суспільне Хмельницький
 http://cdnua05.hls.tv/632/hls/f62d71219200da4130d13b21d23fb23c/4800/stream.m3u8
+#EXTINF:-1 tvg-id="ua-bukovyna" tvg-name="ua-bukovyna-13d3320e" tvg-chno="214" tvg-logo="https://iptvx.one/picons/ua-bukovyna.png" group-title="Регіональні",Суспільне Чернівці
+https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-bukovyna" tvg-name="ua-bukovyna-1c7cc216" tvg-chno="214" tvg-logo="https://iptvx.one/picons/ua-bukovyna.png" group-title="Регіональні",Суспільне Чернівці
 http://cdnua05.hls.tv/643/hls/f62d71219200da4130d13b21d23fb23c/4790/stream.m3u8
+#EXTINF:-1 tvg-id="ua-chernihiv" tvg-name="ua-chernihiv-330cca7d" tvg-chno="215" tvg-logo="https://iptvx.one/picons/ua-chernihiv.png" group-title="Регіональні",Суспільне Чернігів
+https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ua-chernihiv" tvg-name="ua-chernihiv-bcfc3bd1" tvg-chno="215" tvg-logo="https://iptvx.one/picons/ua-chernihiv.png" group-title="Регіональні",Суспільне Чернігів
 http://cdnua05.hls.tv/645/hls/f62d71219200da4130d13b21d23fb23c/4791/stream.m3u8
 #EXTINF:-1 tvg-id="kyiv-24" tvg-name="kyiv-24-8dfa3956" tvg-chno="216" group-title="Регіональні",Київ 24
@@ -882,7 +919,25 @@ http://138.201.201.47//playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="AvtoradioUkraine.ua-4a8a9324" tvg-chno="225" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=avtoradio_fm
-#EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="226" group-title="Нові",Lugansk 24
+#EXTINF:-1 tvg-id="TvoyeKinoHit.ua" tvg-name="TvoyeKinoHit.ua-01712dad" tvg-chno="226" group-title="Нові",Tvoye Kino Hit
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 tvg-id="TvoyeKinoAction.ua" tvg-name="TvoyeKinoAction.ua-d75a6724" tvg-chno="227" group-title="Нові",Tvoye Kino Action
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua" tvg-name="TvoyeKinoRelax.ua-d804124f" tvg-chno="228" group-title="Нові",Tvoye Kino Relax
+http://194.213.121.1:4321/udp/228.0.3.175:1234
+#EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="NovosilkyTV.ua-9adc3331" tvg-chno="229" group-title="Нові",Novosilky TV
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneMykolaiv.ua" tvg-name="SuspilneMykolaiv.ua-0e5e4734" tvg-chno="230" group-title="Нові",Suspilne. Mykolaiv
+https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SuspilneUzhhorod.ua" tvg-name="SuspilneUzhhorod.ua-43d2e9ed" tvg-chno="231" group-title="Нові",Suspilne. Uzhhorod
+https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SuspilneZaporizhzhya.ua" tvg-name="SuspilneZaporizhzhya.ua-4757a905" tvg-chno="232" group-title="Нові",Suspilne. Zaporizhzhya
+https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="SuspilneCherkasy.ua-1eea9560" tvg-chno="233" group-title="Нові",Suspilne. Cherkasy
+https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua" tvg-name="SuspilneIvanoFrankivsk.ua-987fbd46" tvg-chno="234" group-title="Нові",Suspilne. Ivano-Frankivsk
+https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="235" group-title="Нові",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
-#EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="227" group-title="Нові",ICTV Serialy
+#EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="236" group-title="Нові",ICTV Serialy
 http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
