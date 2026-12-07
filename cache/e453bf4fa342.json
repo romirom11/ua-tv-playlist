@@ -170,6 +170,14 @@
 "url": "http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8"
 },
 {
+"name": "Belsat TV (576i)",
+"tvg_id": "BelsatTV.pl@SD",
+"ua": null,
+"ref": null,
+"group": "General",
+"url": "https://iptv.prosto.tv/ch171/index.m3u8"
+},
+{
 "name": "Bigudi (576p)",
 "tvg_id": "Bigudi.ua@SD",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
