@@ -106,12 +106,12 @@
 "url": "http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8"
 },
 {
-"name": "Belsat TV (576i)",
+"name": "Belsat TV",
 "tvg_id": "BelsatTV.pl@SD",
-"ua": null,
+"ua": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
 "ref": null,
 "group": "General",
-"url": "https://iptv.prosto.tv/ch171/index.m3u8"
+"url": "http://138.201.201.47/playlist.php?id=belsattv"
 },
 {
 "name": "Black Sea TV",
@@ -458,12 +458,12 @@
 "url": "https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8"
 },
 {
-"name": "MEGOGO Sport (1080p)",
+"name": "MEGOGO Sport",
 "tvg_id": "MEGOGOSport.ua@SD",
 "ua": null,
 "ref": null,
 "group": "Sports",
-"url": "http://5.188.159.128:8070/megogo_sport/index.m3u8"
+"url": "http://194.213.121.1:4321/udp/228.0.0.19:1234"
 },
 {
 "name": "Misto+ (360p)",

@@ -726,34 +726,34 @@ https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
 https://33news.org/33chanel/live/chunklist_w459617257.m3u8
 #EXTINF:-1 tvg-id="mtm-zaporizhzhia" tvg-name="mtm-zaporizhzhia-0a415bca" tvg-chno="220" group-title="Регіональні",МТМ (Запоріжжя)
 https://stream.ztv.zp.ua/hls/live.m3u8
-#EXTINF:-1 tvg-id="MEGOGOSport.ua" tvg-name="MEGOGOSport.ua-d549b173" tvg-chno="221" group-title="Нові",MEGOGO Sport
-http://5.188.159.128:8070/megogo_sport/index.m3u8
-#EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-name="TV7Kharkiv.ua-906d28af" tvg-chno="222" group-title="Нові",TV7 Kharkiv
+#EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-name="TV7Kharkiv.ua-906d28af" tvg-chno="221" group-title="Нові",TV7 Kharkiv
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
-#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUTLviv.ua-e5284903" tvg-chno="223" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",PravdaTUT Lviv
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUTLviv.ua-e5284903" tvg-chno="222" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",PravdaTUT Lviv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=pravda_lviv
-#EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="AvtoradioUkraine.ua-4a8a9324" tvg-chno="224" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Avtoradio Ukraine
+#EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="AvtoradioUkraine.ua-4a8a9324" tvg-chno="223" group-title="Нові" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=avtoradio_fm
-#EXTINF:-1 tvg-id="TvoyeKinoHit.ua" tvg-name="TvoyeKinoHit.ua-01712dad" tvg-chno="225" group-title="Нові",Tvoye Kino Hit
+#EXTINF:-1 tvg-id="TvoyeKinoHit.ua" tvg-name="TvoyeKinoHit.ua-01712dad" tvg-chno="224" group-title="Нові",Tvoye Kino Hit
 http://194.213.121.1:4321/udp/228.0.3.173:1234
-#EXTINF:-1 tvg-id="TvoyeKinoAction.ua" tvg-name="TvoyeKinoAction.ua-d75a6724" tvg-chno="226" group-title="Нові",Tvoye Kino Action
+#EXTINF:-1 tvg-id="TvoyeKinoAction.ua" tvg-name="TvoyeKinoAction.ua-d75a6724" tvg-chno="225" group-title="Нові",Tvoye Kino Action
 http://194.213.121.1:4321/udp/228.0.3.174:1234
-#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua" tvg-name="TvoyeKinoRelax.ua-d804124f" tvg-chno="227" group-title="Нові",Tvoye Kino Relax
+#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua" tvg-name="TvoyeKinoRelax.ua-d804124f" tvg-chno="226" group-title="Нові",Tvoye Kino Relax
 http://194.213.121.1:4321/udp/228.0.3.175:1234
-#EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="NovosilkyTV.ua-9adc3331" tvg-chno="228" group-title="Нові",Novosilky TV
+#EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="NovosilkyTV.ua-9adc3331" tvg-chno="227" group-title="Нові",Novosilky TV
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
-#EXTINF:-1 tvg-id="SuspilneMykolaiv.ua" tvg-name="SuspilneMykolaiv.ua-0e5e4734" tvg-chno="229" group-title="Нові",Suspilne. Mykolaiv
+#EXTINF:-1 tvg-id="SuspilneMykolaiv.ua" tvg-name="SuspilneMykolaiv.ua-0e5e4734" tvg-chno="228" group-title="Нові",Suspilne. Mykolaiv
 https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneUzhhorod.ua" tvg-name="SuspilneUzhhorod.ua-43d2e9ed" tvg-chno="230" group-title="Нові",Suspilne. Uzhhorod
+#EXTINF:-1 tvg-id="SuspilneUzhhorod.ua" tvg-name="SuspilneUzhhorod.ua-43d2e9ed" tvg-chno="229" group-title="Нові",Suspilne. Uzhhorod
 https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneZaporizhzhya.ua" tvg-name="SuspilneZaporizhzhya.ua-4757a905" tvg-chno="231" group-title="Нові",Suspilne. Zaporizhzhya
+#EXTINF:-1 tvg-id="SuspilneZaporizhzhya.ua" tvg-name="SuspilneZaporizhzhya.ua-4757a905" tvg-chno="230" group-title="Нові",Suspilne. Zaporizhzhya
 https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="SuspilneCherkasy.ua-1eea9560" tvg-chno="232" group-title="Нові",Suspilne. Cherkasy
+#EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="SuspilneCherkasy.ua-1eea9560" tvg-chno="231" group-title="Нові",Suspilne. Cherkasy
 https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua" tvg-name="SuspilneIvanoFrankivsk.ua-987fbd46" tvg-chno="233" group-title="Нові",Suspilne. Ivano-Frankivsk
+#EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua" tvg-name="SuspilneIvanoFrankivsk.ua-987fbd46" tvg-chno="232" group-title="Нові",Suspilne. Ivano-Frankivsk
 https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="MEGOGOSport.ua" tvg-name="MEGOGOSport.ua-215116bd" tvg-chno="233" group-title="Нові",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk24.ua-a3bc8b22" tvg-chno="234" group-title="Нові",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
 #EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-name="ICTVSerialy.ua-d3793a03" tvg-chno="235" group-title="Нові",ICTV Serialy

@@ -434,14 +434,6 @@
 "url": "https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8"
 },
 {
-"name": "MEGOGO Sport (1080p)",
-"tvg_id": "MEGOGOSport.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://5.188.159.128:8070/megogo_sport/index.m3u8"
-},
-{
 "name": "Micto (360p)",
 "tvg_id": "MistoPlus.ua@SD",
 "ua": null,
@@ -1224,6 +1216,14 @@
 "ref": null,
 "group": "",
 "url": "http://138.201.201.47/playlist.php?id=suspilne-donbas"
+},
+{
+"name": "MEGOGO Sport",
+"tvg_id": "MEGOGOSport.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.0.19:1234"
 }
 ]
 }
