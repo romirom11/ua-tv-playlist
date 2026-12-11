@@ -50,6 +50,14 @@
 "url": "http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
 },
 {
+"name": "AMC Europe Ukraine",
+"tvg_id": "AMCEurope.uk@Ukraine",
+"ua": null,
+"ref": null,
+"group": "Movies",
+"url": "https://allinonereborn2.online/xc/index.php?id=293286"
+},
+{
 "name": "Apostrophe TV (1080p)",
 "tvg_id": "ApostropheTV.ua@SD",
 "ua": "curl/8.16.0",
