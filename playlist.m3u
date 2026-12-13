@@ -408,6 +408,8 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 http://94.130.32.80/PikselHD/index.m3u8?token=Home
 #EXTINF:-1 tvg-id="pixel" tvg-name="pixel-68ddc82c" tvg-chno="132" tvg-logo="https://iptvx.one/picons/pixel.png" group-title="Дитячі",Піксель TV
 http://iptv.prosto.tv:7000/ch67/video.m3u8
+#EXTINF:-1 tvg-id="plusplus" tvg-name="plusplus-b66e29ea" tvg-chno="133" tvg-logo="https://iptvx.one/picons/plusplus.png" group-title="Дитячі",PLUSPLUS
+http://194.213.121.1:4321/udp/228.0.3.61:1234
 #EXTINF:-1 tvg-id="plusplus" tvg-name="plusplus-49eb4abf" tvg-chno="133" tvg-logo="https://iptvx.one/picons/plusplus.png" group-title="Дитячі",PLUSPLUS
 http://stream.mcquack.net/339/index.m3u8
 #EXTINF:-1 tvg-id="plusplus" tvg-name="plusplus-383a774e" tvg-chno="133" tvg-logo="https://iptvx.one/picons/plusplus.png" group-title="Дитячі",PLUSPLUS
