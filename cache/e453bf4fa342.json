@@ -378,7 +378,7 @@
 "url": "https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8"
 },
 {
-"name": "K2 (720p)",
+"name": "K2 (Ukraine) (720p)",
 "tvg_id": "K2.ua@SD",
 "ua": null,
 "ref": null,
@@ -512,14 +512,6 @@
 "ref": null,
 "group": "Documentary",
 "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
-},
-{
-"name": "Nickelodeon (Poland) (1080p)",
-"tvg_id": "Nickelodeon.pl@SD",
-"ua": null,
-"ref": null,
-"group": "Kids",
-"url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b"
 },
 {
 "name": "Novyny.Live",
@@ -984,6 +976,14 @@
 "ref": null,
 "group": "News",
 "url": "https://ott.columbus.te.ua/ternopil1/index.m3u8"
+},
+{
+"name": "TET (1080p)",
+"tvg_id": "TET.ua@SD",
+"ua": null,
+"ref": null,
+"group": "Undefined",
+"url": "http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8"
 },
 {
 "name": "TIS TV (720p)",
