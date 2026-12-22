@@ -25,6 +25,8 @@ https://edge3.iptv.macc.com.ua/img/inter_3/index.m3u8
 http://stream.mcquack.net/157/index.m3u8
 #EXTINF:-1 tvg-id="novy-kanal-ua" tvg-name="novy-kanal-ua-3f820eba" tvg-chno="7" tvg-logo="https://iptvx.one/picons/novy-kanal-ua.png" group-title="Загальнонаціональні",Новий канал
 http://51.15.176.84/hls/novy-live/index.m3u8
+#EXTINF:-1 tvg-id="tet-ua" tvg-name="tet-ua-4f03fc9e" tvg-chno="8" tvg-logo="https://iptvx.one/picons/tet.png" group-title="Загальнонаціональні",ТЕТ
+http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 tvg-id="tet-ua" tvg-name="tet-ua-537f22e0" tvg-chno="8" tvg-logo="https://iptvx.one/picons/tet.png" group-title="Загальнонаціональні",ТЕТ
 http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 tvg-id="tet-ua" tvg-name="tet-ua-d76aaed2" tvg-chno="8" tvg-logo="https://iptvx.one/picons/tet.png" group-title="Загальнонаціональні",ТЕТ
@@ -502,6 +504,8 @@ http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 http://cdnua05.hls.tv/0338/hls/8743361621b245838bee193c9ec28322/4880/stream.m3u8
 #EXTINF:-1 tvg-id="otv-dnipro" tvg-name="otv-dnipro-7af380fd" tvg-chno="160" group-title="Регіональні",OTV (Дніпро)
 https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
+#EXTINF:-1 tvg-id="otv-dnipro" tvg-name="otv-dnipro-b182f580" tvg-chno="160" group-title="Регіональні",OTV (Дніпро)
+http://88.212.7.14/live/otv/playlist.m3u8
 #EXTINF:-1 tvg-id="11kanal" tvg-name="11kanal-83b4ab2c" tvg-chno="161" tvg-logo="https://iptvx.one/picons/11kanal.png" group-title="Регіональні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",11 канал (Дніпро)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
 https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
