@@ -610,8 +610,6 @@ https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
 https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=&key=3i277
 #EXTINF:-1 tvg-id="orbita-pokrovsk" tvg-name="orbita-pokrovsk-7ede878f" tvg-chno="183" group-title="Регіональні",Орбіта (Покровськ)
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
-#EXTINF:-1 tvg-id="televsesvit" tvg-name="televsesvit-74712590" tvg-chno="184" tvg-logo="https://iptvx.one/picons/televsesvit.png" group-title="Регіональні",Телевсесвіт
-https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="tv4-ternopil" tvg-name="tv4-ternopil-ca8f2f96" tvg-chno="185" tvg-logo="https://iptvx.one/picons/tv4-ternopil.png" group-title="Регіональні",TV-4 (Тернопіль)
 https://vs2126.vcdn.biz/c27a63fda28be51f87a7d0046de1f4b8_megogo/live/hls/b/700_2490/u_sid/0/o/71044361/rsid/393818da-edd4-44bd-b2db-4ebf226abd3d/u_uid/0/u_vod/1/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/5.63.189.224*asn/u_did/web_0voqy4czLIxD4iwJZ0z0GctEMa9GIH7A/type.live/playlist.m3u8
 #EXTINF:-1 tvg-id="tv4-ternopil" tvg-name="tv4-ternopil-793f3dfb" tvg-chno="185" tvg-logo="https://iptvx.one/picons/tv4-ternopil.png" group-title="Регіональні",TV-4 (Тернопіль)
@@ -648,8 +646,6 @@ https://stream.uagit.tv/gittv.m3u8
 http://stream.uagit.tv/gittv.m3u8?key=iptv.org.ua
 #EXTINF:-1 tvg-id="git" tvg-name="git-9265016e" tvg-chno="196" group-title="Регіональні",GIT
 https://stream.uagit.tv/gittv.m3u8?cur=tva.org.ua&key=3i277
-#EXTINF:-1 tvg-id="tis-tv" tvg-name="tis-tv-d734940a" tvg-chno="197" group-title="Регіональні",TIS TV
-https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
 #EXTINF:-1 tvg-id="tis-tv" tvg-name="tis-tv-44465afb" tvg-chno="197" group-title="Регіональні",TIS TV
 http://radio.nrcu.gov.ua:8000/tysafm-mp3
 #EXTINF:-1 tvg-id="i-ua-tv" tvg-name="i-ua-tv-2a96adfd" tvg-chno="198" group-title="Регіональні",I-UA.tv

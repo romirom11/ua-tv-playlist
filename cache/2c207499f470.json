@@ -658,22 +658,6 @@
 "url": "http://92.253.233.136/uploads/playlist.m3u8"
 },
 {
-"name": "Televsesvit (1080p)",
-"tvg_id": "Televsesvit.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8"
-},
-{
-"name": "TIS TV (720p)",
-"tvg_id": "TISTV.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8"
-},
-{
 "name": "TRK Ildana (720p)",
 "tvg_id": "TRKIldana.ua@SD",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
@@ -872,14 +856,6 @@
 "ref": null,
 "group": "",
 "url": "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8"
-},
-{
-"name": "Тернопіль 1 (720p)",
-"tvg_id": "Ternopil1.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://ott.columbus.te.ua/ternopil1/index.m3u8"
 },
 {
 "name": "ТРК Алекс (576p)",
