@@ -514,6 +514,14 @@
 "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
 },
 {
+"name": "Nickelodeon (Poland) (404p)",
+"tvg_id": "Nickelodeon.pl@SD",
+"ua": null,
+"ref": null,
+"group": "Kids",
+"url": "http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8"
+},
+{
 "name": "Novyny.Live",
 "tvg_id": "NovynyLive.ua@SD",
 "ua": null,
