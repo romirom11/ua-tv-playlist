@@ -98,6 +98,14 @@
 "url": "https://avers.pp.ua/hls/efir.m3u8"
 },
 {
+"name": "Avtoradio Ukraine",
+"tvg_id": "AvtoradioUkraine.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=avtoradio_fm"
+},
+{
 "name": "BamBarBia TV (720p) [Not 24/7]",
 "tvg_id": "BamBarBiaTV.ua@SD",
 "ua": null,
@@ -434,6 +442,14 @@
 "url": "https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8"
 },
 {
+"name": "MEGOGO Sport",
+"tvg_id": "MEGOGOSport.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.0.19:1234"
+},
+{
 "name": "Micto (360p)",
 "tvg_id": "MistoPlus.ua@SD",
 "ua": null,
@@ -480,6 +496,14 @@
 "ref": null,
 "group": "",
 "url": "http://46.32.176.50/natgeowild/index.m3u8"
+},
+{
+"name": "Novosilky TV (720p)",
+"tvg_id": "NovosilkyTV.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8"
 },
 {
 "name": "Novyny.Live",
@@ -544,6 +568,22 @@
 "ref": null,
 "group": "",
 "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8"
+},
+{
+"name": "PLUSPLUS",
+"tvg_id": "PLUSPLUS.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.3.61:1234"
+},
+{
+"name": "PravdaTUT Lviv",
+"tvg_id": "PravdaTUTLviv.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=pravda_lviv"
 },
 {
 "name": "Prokino (360p)",
@@ -626,6 +666,214 @@
 "url": "http://dtv.vol.net.ua/super_plus/index.m3u8"
 },
 {
+"name": "Suspilne. Cherkasy [Geo-blocked]",
+"tvg_id": "SuspilneCherkasy.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Chernihiv [Geo-blocked]",
+"tvg_id": "SuspilneChernihiv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Chernivtsi [Geo-blocked]",
+"tvg_id": "SuspilneChernivtsi.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Dnipro [Geo-blocked]",
+"tvg_id": "SuspilneDnipro.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Donbas",
+"tvg_id": "SuspilneDonbas.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=suspilne-donbas"
+},
+{
+"name": "Suspilne. Ivano-Frankivsk [Geo-blocked]",
+"tvg_id": "SuspilneIvanoFrankivsk.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Kharkiv [Geo-blocked]",
+"tvg_id": "SuspilneKharkiv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Kherson [Geo-blocked]",
+"tvg_id": "SuspilneKherson.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Khmelnytskyi [Geo-blocked]",
+"tvg_id": "SuspilneKhmelnytskyi.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Kropyvnytskyi [Geo-blocked]",
+"tvg_id": "SuspilneKropyvnytskyi.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Krym [Geo-blocked]",
+"tvg_id": "SuspilneKrym.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8"
+},
+{
+"name": "Suspilne. Kultura [Geo-blocked]",
+"tvg_id": "SuspilneKultura.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Kyiv [Geo-blocked]",
+"tvg_id": "SuspilneKyiv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8"
+},
+{
+"name": "Suspilne. Lutsk [Geo-blocked]",
+"tvg_id": "SuspilneLutsk.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Lviv [Geo-blocked]",
+"tvg_id": "SuspilneLviv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8"
+},
+{
+"name": "Suspilne. Mykolaiv [Geo-blocked]",
+"tvg_id": "SuspilneMykolaiv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Odesa [Geo-blocked]",
+"tvg_id": "SuspilneOdesa.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Poltava [Geo-blocked]",
+"tvg_id": "SuspilnePoltava.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Rivne [Geo-blocked]",
+"tvg_id": "SuspilneRivne.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Sport [Geo-blocked]",
+"tvg_id": "SuspilneSport.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Sumy [Geo-blocked]",
+"tvg_id": "SuspilneSumy.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Ternopil [Geo-blocked]",
+"tvg_id": "SuspilneTernopil.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Uzhhorod [Geo-blocked]",
+"tvg_id": "SuspilneUzhhorod.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Vinnytsia (1080p) [Geo-blocked]",
+"tvg_id": "SuspilneVinnytsia.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8"
+},
+{
+"name": "Suspilne. Zaporizhzhya [Geo-blocked]",
+"tvg_id": "SuspilneZaporizhzhya.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8"
+},
+{
+"name": "Suspilne. Zhytomyr [Geo-blocked]",
+"tvg_id": "SuspilneZhytomyr.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8"
+},
+{
 "name": "Svarozhychy (1080p)",
 "tvg_id": "Svarozhychy.ua@SD",
 "ua": null,
@@ -658,6 +906,14 @@
 "url": "http://92.253.233.136/uploads/playlist.m3u8"
 },
 {
+"name": "TET (1080p)",
+"tvg_id": "TET.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8"
+},
+{
 "name": "TRK Ildana (720p)",
 "tvg_id": "TRKIldana.ua@SD",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
@@ -672,6 +928,14 @@
 "ref": null,
 "group": "",
 "url": "https://tv7plus.com/hls/tv7_site.m3u8"
+},
+{
+"name": "TV7 Kharkiv (576p)",
+"tvg_id": "TV7Kharkiv.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
 },
 {
 "name": "TV Rivne 1 (720p)",
@@ -706,6 +970,38 @@
 "url": "https://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8"
 },
 {
+"name": "Tvoye Kino Action",
+"tvg_id": "TvoyeKinoAction.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.3.174:1234"
+},
+{
+"name": "Tvoye Kino Hit",
+"tvg_id": "TvoyeKinoHit.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.3.173:1234"
+},
+{
+"name": "Tvoye Kino Relax",
+"tvg_id": "TvoyeKinoRelax.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.3.175:1234"
+},
+{
+"name": "U Travel",
+"tvg_id": "UTravel.ua@SD",
+"ua": null,
+"ref": null,
+"group": "",
+"url": "http://194.213.121.1:4321/udp/228.0.0.42:1234"
+},
+{
 "name": "UPL.TV",
 "tvg_id": "UPLTV.ua@SD",
 "ua": null,
@@ -720,6 +1016,38 @@
 "ref": null,
 "group": "",
 "url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8"
+},
+{
+"name": "Viasat Kino",
+"tvg_id": "ViasatKino.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_kino"
+},
+{
+"name": "Viasat Kino Action",
+"tvg_id": "ViasatKinoAction.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_action"
+},
+{
+"name": "Viasat Kino Comedy",
+"tvg_id": "ViasatKinoComedy.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_comedy"
+},
+{
+"name": "Viasat Kino World",
+"tvg_id": "ViasatKinoWorld.ua@SD",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+"ref": null,
+"group": "",
+"url": "http://138.201.201.47/playlist.php?id=viasat_world"
 },
 {
 "name": "Z (Запорожье) (1080p)",
@@ -888,334 +1216,6 @@
 "ref": null,
 "group": "",
 "url": "http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8"
-},
-{
-"name": "TV7 Kharkiv (576p)",
-"tvg_id": "TV7Kharkiv.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
-},
-{
-"name": "PravdaTUT Lviv",
-"tvg_id": "PravdaTUTLviv.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47//playlist.php?id=pravda_lviv"
-},
-{
-"name": "Avtoradio Ukraine",
-"tvg_id": "AvtoradioUkraine.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47//playlist.php?id=avtoradio_fm"
-},
-{
-"name": "U Travel",
-"tvg_id": "UTravel.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://194.213.121.1:4321/udp/228.0.0.42:1234"
-},
-{
-"name": "Viasat Kino",
-"tvg_id": "ViasatKino.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47/playlist.php?id=viasat_kino"
-},
-{
-"name": "Viasat Kino Action",
-"tvg_id": "ViasatKinoAction.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47/playlist.php?id=viasat_action"
-},
-{
-"name": "Viasat Kino Comedy",
-"tvg_id": "ViasatKinoComedy.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47/playlist.php?id=viasat_comedy"
-},
-{
-"name": "Viasat Kino World",
-"tvg_id": "ViasatKinoWorld.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47/playlist.php?id=viasat_world"
-},
-{
-"name": "Tvoye Kino Hit",
-"tvg_id": "TvoyeKinoHit.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://194.213.121.1:4321/udp/228.0.3.173:1234"
-},
-{
-"name": "Tvoye Kino Action",
-"tvg_id": "TvoyeKinoAction.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://194.213.121.1:4321/udp/228.0.3.174:1234"
-},
-{
-"name": "Tvoye Kino Relax",
-"tvg_id": "TvoyeKinoRelax.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://194.213.121.1:4321/udp/228.0.3.175:1234"
-},
-{
-"name": "Novosilky TV (720p)",
-"tvg_id": "NovosilkyTV.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8"
-},
-{
-"name": "Suspilne. Odesa [Geo-blocked]",
-"tvg_id": "SuspilneOdesa.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Mykolaiv [Geo-blocked]",
-"tvg_id": "SuspilneMykolaiv.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Uzhhorod [Geo-blocked]",
-"tvg_id": "SuspilneUzhhorod.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Krym [Geo-blocked]",
-"tvg_id": "SuspilneKrym.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8"
-},
-{
-"name": "Suspilne. Kherson [Geo-blocked]",
-"tvg_id": "SuspilneKherson.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Kultura [Geo-blocked]",
-"tvg_id": "SuspilneKultura.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Sport [Geo-blocked]",
-"tvg_id": "SuspilneSport.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Dnipro [Geo-blocked]",
-"tvg_id": "SuspilneDnipro.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Kyiv [Geo-blocked]",
-"tvg_id": "SuspilneKyiv.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8"
-},
-{
-"name": "Suspilne. Khmelnytskyi [Geo-blocked]",
-"tvg_id": "SuspilneKhmelnytskyi.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Lutsk [Geo-blocked]",
-"tvg_id": "SuspilneLutsk.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Vinnytsia (1080p) [Geo-blocked]",
-"tvg_id": "SuspilneVinnytsia.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8"
-},
-{
-"name": "Suspilne. Zhytomyr [Geo-blocked]",
-"tvg_id": "SuspilneZhytomyr.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Kropyvnytskyi [Geo-blocked]",
-"tvg_id": "SuspilneKropyvnytskyi.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Ternopil [Geo-blocked]",
-"tvg_id": "SuspilneTernopil.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Chernivtsi [Geo-blocked]",
-"tvg_id": "SuspilneChernivtsi.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Chernihiv [Geo-blocked]",
-"tvg_id": "SuspilneChernihiv.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Zaporizhzhya [Geo-blocked]",
-"tvg_id": "SuspilneZaporizhzhya.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Lviv [Geo-blocked]",
-"tvg_id": "SuspilneLviv.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8"
-},
-{
-"name": "Suspilne. Poltava [Geo-blocked]",
-"tvg_id": "SuspilnePoltava.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Rivne [Geo-blocked]",
-"tvg_id": "SuspilneRivne.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Sumy [Geo-blocked]",
-"tvg_id": "SuspilneSumy.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Kharkiv [Geo-blocked]",
-"tvg_id": "SuspilneKharkiv.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Cherkasy [Geo-blocked]",
-"tvg_id": "SuspilneCherkasy.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Ivano-Frankivsk [Geo-blocked]",
-"tvg_id": "SuspilneIvanoFrankivsk.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8"
-},
-{
-"name": "Suspilne. Donbas",
-"tvg_id": "SuspilneDonbas.ua@SD",
-"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-"ref": null,
-"group": "",
-"url": "http://138.201.201.47/playlist.php?id=suspilne-donbas"
-},
-{
-"name": "MEGOGO Sport",
-"tvg_id": "MEGOGOSport.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://194.213.121.1:4321/udp/228.0.0.19:1234"
-},
-{
-"name": "PLUSPLUS",
-"tvg_id": "PLUSPLUS.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://194.213.121.1:4321/udp/228.0.3.61:1234"
-},
-{
-"name": "TET (1080p)",
-"tvg_id": "TET.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8"
 }
 ]
 }
