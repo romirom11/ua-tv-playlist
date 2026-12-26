@@ -87,7 +87,7 @@
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
 "ref": null,
 "group": "Auto",
-"url": "http://138.201.201.47//playlist.php?id=avtoradio_fm"
+"url": "http://138.201.201.47/playlist.php?id=avtoradio_fm"
 },
 {
 "name": "Balta TV (768p)",
@@ -735,7 +735,7 @@
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
 "ref": null,
 "group": "Undefined",
-"url": "http://138.201.201.47//playlist.php?id=pravda_lviv"
+"url": "http://138.201.201.47/playlist.php?id=pravda_lviv"
 },
 {
 "name": "Prokino (360p)",
