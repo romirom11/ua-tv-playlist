@@ -378,7 +378,7 @@
 "url": "https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8"
 },
 {
-"name": "K2 (Ukraine) (720p)",
+"name": "K2 (720p)",
 "tvg_id": "K2.ua@SD",
 "ua": null,
 "ref": null,
@@ -512,14 +512,6 @@
 "ref": null,
 "group": "Documentary",
 "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
-},
-{
-"name": "Nickelodeon (Poland) (404p)",
-"tvg_id": "Nickelodeon.pl@SD",
-"ua": null,
-"ref": null,
-"group": "Kids",
-"url": "http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8"
 },
 {
 "name": "Novyny.Live",
@@ -736,14 +728,6 @@
 "ref": null,
 "group": "Entertainment",
 "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8"
-},
-{
-"name": "Sport 1 (Ukraine) (576p)",
-"tvg_id": "Sport1.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Sports",
-"url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8"
 },
 {
 "name": "Super+ (360p)",
@@ -976,22 +960,6 @@
 "ref": null,
 "group": "General",
 "url": "https://stream.rai.ua/rai/stream.m3u8"
-},
-{
-"name": "TET (1080p)",
-"tvg_id": "TET.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Undefined",
-"url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8"
-},
-{
-"name": "Travel Channel EMEA (720p)",
-"tvg_id": "TravelChannelEMEA.uk@SD",
-"ua": null,
-"ref": null,
-"group": "Travel",
-"url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8"
 },
 {
 "name": "TRK Aleks (576p)",

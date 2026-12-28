@@ -25,8 +25,6 @@ https://edge3.iptv.macc.com.ua/img/inter_3/index.m3u8
 http://stream.mcquack.net/157/index.m3u8
 #EXTINF:-1 tvg-id="novy-kanal-ua" tvg-name="novy-kanal-ua-3f820eba" tvg-chno="7" tvg-logo="https://iptvx.one/picons/novy-kanal-ua.png" group-title="Загальнонаціональні",Новий канал
 http://51.15.176.84/hls/novy-live/index.m3u8
-#EXTINF:-1 tvg-id="tet-ua" tvg-name="tet-ua-4f03fc9e" tvg-chno="8" tvg-logo="https://iptvx.one/picons/tet.png" group-title="Загальнонаціональні",ТЕТ
-http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 tvg-id="tet-ua" tvg-name="tet-ua-d76aaed2" tvg-chno="8" tvg-logo="https://iptvx.one/picons/tet.png" group-title="Загальнонаціональні",ТЕТ
 http://stream.mcquack.net/338/index.m3u8
 #EXTINF:-1 tvg-id="tet-ua" tvg-name="tet-ua-b7c547db" tvg-chno="8" tvg-logo="https://iptvx.one/picons/tet.png" group-title="Загальнонаціональні",ТЕТ
@@ -172,8 +170,6 @@ https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 #EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-name="suspilne-sport-ua-ba13e436" tvg-chno="33" tvg-logo="https://iptvx.one/picons/suspilne-sport-ua.png" group-title="Спорт",Суспільне Спорт
 https://tva.in.ua/live/susp-sport.m3u8?key=fas-tv.com
-#EXTINF:-1 tvg-id="sport1-ua" tvg-name="sport1-ua-47d116cb" tvg-chno="35" tvg-logo="https://iptvx.one/picons/sport1ua.png" group-title="Спорт",Спорт 1
-http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8
 #EXTINF:-1 tvg-id="divisport" tvg-name="divisport-d04f3bbd" tvg-chno="41" tvg-logo="https://iptvx.one/picons/divisport.png" group-title="Спорт",DiviSport
 https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
 #EXTINF:-1 tvg-id="maincast-sport" tvg-name="maincast-sport-6fe61427" tvg-chno="42" tvg-logo="https://iptvx.one/picons/maincast-sport.png" group-title="Спорт",Maincast Sport

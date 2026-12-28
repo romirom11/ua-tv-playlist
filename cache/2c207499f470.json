@@ -906,14 +906,6 @@
 "url": "http://92.253.233.136/uploads/playlist.m3u8"
 },
 {
-"name": "TET (1080p)",
-"tvg_id": "TET.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8"
-},
-{
 "name": "TRK Ildana (720p)",
 "tvg_id": "TRKIldana.ua@SD",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
@@ -1216,14 +1208,6 @@
 "ref": null,
 "group": "",
 "url": "http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8"
-},
-{
-"name": "Sport 1 (576p)",
-"tvg_id": "Sport1.ua@SD",
-"ua": null,
-"ref": null,
-"group": "",
-"url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8"
 }
 ]
 }
