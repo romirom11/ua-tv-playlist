@@ -215,6 +215,8 @@ http://cdnua05.hls.tv/923/hls/8743361621b245838bee193c9ec28322/4837/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c40984de" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Viasat Kino
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_kino
+#EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-302aa157" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c9a3519e" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-b5c2e377" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
