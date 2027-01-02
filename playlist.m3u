@@ -39,8 +39,6 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 http://94.130.32.80/NTNHD/index.m3u8?token=Home
 #EXTINF:-1 tvg-id="ntn-ua" tvg-name="ntn-ua-48dbf0dd" tvg-chno="9" tvg-logo="https://iptvx.one/picons/ntn-ua.png" group-title="Загальнонаціональні",НТН
 https://edge2.iptv.macc.com.ua/img/ntn_3/index.m3u8?bw986329639912.m3u8
-#EXTINF:-1 tvg-id="mega-ua" tvg-name="mega-ua-987eabe2" tvg-chno="10" tvg-logo="https://iptvx.one/picons/mega-ua.png" group-title="Загальнонаціональні",Мега
-http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 #EXTINF:-1 tvg-id="mega-ua" tvg-name="mega-ua-3550fdcc" tvg-chno="10" tvg-logo="https://iptvx.one/picons/mega-ua.png" group-title="Загальнонаціональні",Мега
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="k1-ua" tvg-name="k1-ua-bcabdfe5" tvg-chno="11" tvg-logo="https://iptvx.one/picons/k1-ua.png" group-title="Загальнонаціональні",К1
@@ -174,8 +172,6 @@ https://tva.in.ua/live/susp-sport.m3u8?key=fas-tv.com
 https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
 #EXTINF:-1 tvg-id="maincast-sport" tvg-name="maincast-sport-6fe61427" tvg-chno="42" tvg-logo="https://iptvx.one/picons/maincast-sport.png" group-title="Спорт",Maincast Sport
 srt://87.245.216.208:5001
-#EXTINF:-1 tvg-id="upltv" tvg-name="upltv-6f9bec27" tvg-chno="45" tvg-logo="https://iptvx.one/picons/upltv.png" group-title="Спорт",УПЛ ТБ
-http://dtv.vol.net.ua/UPL-TV/index.m3u8
 #EXTINF:-1 tvg-id="xsport" tvg-name="xsport-af521299" tvg-chno="47" group-title="Спорт",XSport
 http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 #EXTINF:-1 tvg-id="xsport" tvg-name="xsport-0434b0ac" tvg-chno="47" group-title="Спорт",XSport
@@ -215,8 +211,6 @@ http://cdnua05.hls.tv/923/hls/8743361621b245838bee193c9ec28322/4837/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c40984de" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Viasat Kino
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_kino
-#EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-302aa157" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-c9a3519e" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
 #EXTINF:-1 tvg-id="tv1000-cee" tvg-name="tv1000-cee-b5c2e377" tvg-chno="64" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" group-title="Кіно",Viasat Kino
@@ -250,12 +244,8 @@ http://cdnua05.hls.tv/929/hls/8743361621b245838bee193c9ec28322/4846/stream.m3u8
 http://cdnua05.hls.tv/932/hls/8743361621b245838bee193c9ec28322/4846/stream.m3u8
 #EXTINF:-1 tvg-id="cine-plus-ledend" tvg-name="cine-plus-ledend-af5eb6d0" tvg-chno="70" tvg-logo="https://iptvx.one/picons/cine-plus-ledend.png" group-title="Кіно",Cine+ Legend
 http://193.27.209.122/cine_plus_legend/index.m3u8
-#EXTINF:-1 tvg-id="hollywood" tvg-name="hollywood-822c0d5f" tvg-chno="71" tvg-logo="https://iptvx.one/picons/hollywood.png" group-title="Кіно",Hollywood
-http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 #EXTINF:-1 tvg-id="hollywood" tvg-name="hollywood-5c9a0598" tvg-chno="71" tvg-logo="https://iptvx.one/picons/hollywood.png" group-title="Кіно",Hollywood
 http://146.120.14.239:3001/play/a06t
-#EXTINF:-1 tvg-id="prokino" tvg-name="prokino-9dcf5350" tvg-chno="72" tvg-logo="https://iptvx.one/picons/prokino.png" group-title="Кіно",ProKino
-http://dtv.vol.net.ua/ProKino/index.m3u8
 #EXTINF:-1 tvg-id="continent-e" tvg-name="continent-e-cdc612ee" tvg-chno="73" tvg-logo="https://iptvx.one/picons/continent-e.png" group-title="Кіно",Continent E
 http://95.67.12.82:9083
 #EXTINF:-1 tvg-id="continent-e" tvg-name="continent-e-f2f5a8fe" tvg-chno="73" tvg-logo="https://iptvx.one/picons/continent-e.png" group-title="Кіно",Continent E
@@ -296,8 +286,6 @@ https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 http://94.130.32.80/KvartalTV/index.m3u8?token=Home
 #EXTINF:-1 tvg-id="kvartal-tv" tvg-name="kvartal-tv-facb8490" tvg-chno="88" tvg-logo="https://iptvx.one/picons/kvartal-tv.png" group-title="Серіали",RAZ 3
 http://iptv.prosto.tv:7000/ch65/video.m3u8
-#EXTINF:-1 tvg-id="super-plus" tvg-name="super-plus-24aafd75" tvg-chno="89" group-title="Серіали",Super+
-http://dtv.vol.net.ua/super_plus/index.m3u8
 #EXTINF:-1 tvg-id="simejny-melodramy-plus-ua" tvg-name="simejny-melodramy-plus-ua-10017500" tvg-chno="90" tvg-logo="https://iptvx.one/picons/simejny-melodramy-plus-ua.png" group-title="Серіали",Сімейні мелодрами+
 http://cdnua05.hls.tv/617/hls/f62d71219200da4130d13b21d23fb23c/4892/stream.m3u8
 #EXTINF:-1 tvg-id="simejny-melodramy-plus-ua" tvg-name="simejny-melodramy-plus-ua-9842ae09" tvg-chno="90" tvg-logo="https://iptvx.one/picons/simejny-melodramy-plus-ua.png" group-title="Серіали",Сімейні мелодрами+
@@ -334,8 +322,6 @@ http://stream.mcquack.net/435/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.141/index.m3u8
 #EXTINF:-1 tvg-id="viasat-history" tvg-name="viasat-history-1b7e5884" tvg-chno="107" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Пізнавальні",Viasat History
 http://158.101.222.193:88/georgia_play.php?id=viasathist
-#EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-fc5fce73" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
-http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-ed341a9d" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
 http://158.101.222.193:88/georgia_play.php?id=viasatexp
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="viasat-explore-c832315c" tvg-chno="108" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Пізнавальні",Viasat Explore
@@ -344,21 +330,13 @@ http://iptv.prosto.tv:7000/ch85/video.m3u8
 http://158.101.222.193:88/georgia_play.php?id=viasatnat
 #EXTINF:-1 tvg-id="viasat-nature" tvg-name="viasat-nature-20d888fb" tvg-chno="109" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Пізнавальні",Viasat Nature
 http://iptv.prosto.tv:7000/ch84/video.m3u8
-#EXTINF:-1 tvg-id="nat-geo-wild-pl" tvg-name="nat-geo-wild-pl-6ac92b06" tvg-chno="110" tvg-logo="https://iptvx.one/picons/nat-geo-wild-pl.png" group-title="Пізнавальні",National Geographic Wild
-http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 #EXTINF:-1 tvg-id="nat-geo-wild-pl" tvg-name="nat-geo-wild-pl-581f289d" tvg-chno="110" tvg-logo="https://iptvx.one/picons/nat-geo-wild-pl.png" group-title="Пізнавальні" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://46.32.176.50/natgeowild/index.m3u8
-#EXTINF:-1 tvg-id="history" tvg-name="history-400b1d75" tvg-chno="111" group-title="Пізнавальні",History
-http://dtv.vol.net.ua/History_HD/index.m3u8
-#EXTINF:-1 tvg-id="history-2" tvg-name="history-2-7eca1084" tvg-chno="112" group-title="Пізнавальні",History 2
-http://dtv.vol.net.ua/H2-HD/index.m3u8
 #EXTINF:-1 tvg-id="fauna" tvg-name="fauna-8cf1b6af" tvg-chno="114" tvg-logo="https://iptvx.one/picons/fauna.png" group-title="Пізнавальні",Фауна
 http://iptv.prosto.tv:7000/ch95/video.m3u8
 #EXTINF:-1 tvg-id="terra" tvg-name="terra-64318f0a" tvg-chno="115" tvg-logo="https://iptvx.one/picons/tera.png" group-title="Пізнавальні",Терра
 http://iptv.prosto.tv:7000/ch101/video.m3u8
-#EXTINF:-1 tvg-id="one-planet" tvg-name="one-planet-4afc8cf8" tvg-chno="116" tvg-logo="https://iptvx.one/picons/one-planet.png" group-title="Пізнавальні",One Planet
-http://dtv.vol.net.ua/OnePlanet/index.m3u8
 #EXTINF:-1 tvg-id="one-planet" tvg-name="one-planet-fcca56d2" tvg-chno="116" tvg-logo="https://iptvx.one/picons/one-planet.png" group-title="Пізнавальні",One Planet
 http://cdnua05.hls.tv/915/hls/8743361621b245838bee193c9ec28322/4832/stream.m3u8
 #EXTINF:-1 tvg-id="one-planet" tvg-name="one-planet-7b79fde6" tvg-chno="116" tvg-logo="https://iptvx.one/picons/one-planet.png" group-title="Пізнавальні",One Planet
@@ -432,8 +410,6 @@ http://iptv.prosto.tv:7000/ch76/video.m3u8
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="kus-kus" tvg-name="kus-kus-a04bd67b" tvg-chno="137" tvg-logo="https://iptvx.one/picons/kus-kus.png" group-title="Дитячі",Кус-Кус
 http://iptv.prosto.tv:7000/ch103/video.m3u8
-#EXTINF:-1 tvg-id="m1-ua" tvg-name="m1-ua-8d93da17" tvg-chno="139" tvg-logo="https://iptvx.one/picons/m1-ua.png" group-title="Музичні",M1
-http://dtv.vol.net.ua/M1-HD/index.m3u8
 #EXTINF:-1 tvg-id="m1-ua" tvg-name="m1-ua-895d9d8f" tvg-chno="139" tvg-logo="https://iptvx.one/picons/m1-ua.png" group-title="Музичні",M1
 http://stream.mcquack.net/218/index.m3u8
 #EXTINF:-1 tvg-id="m1-ua" tvg-name="m1-ua-f29597f0" tvg-chno="139" tvg-logo="https://iptvx.one/picons/m1-ua.png" group-title="Музичні",M1
@@ -459,10 +435,10 @@ http://cdnua05.hls.tv/942/hls/8743361621b245838bee193c9ec28322/3987/stream.m3u8
 #EXTINF:-1 tvg-id="megogo-music" tvg-name="megogo-music-f188c5ad" tvg-chno="146" group-title="Музичні" http-user-agent="curl/8.16.0",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
-#EXTINF:-1 tvg-id="happy-radio-tv" tvg-name="happy-radio-tv-d71d33ec" tvg-chno="148" group-title="Музичні",Happy Radio TV
-https://tv.mediacp.eu:8081/happyradio/index.m3u8
 #EXTINF:-1 tvg-id="happy-radio-tv" tvg-name="happy-radio-tv-81703dad" tvg-chno="148" group-title="Музичні",Happy Radio TV
 https://tv.happyradio.fm/live/index.m3u8
+#EXTINF:-1 tvg-id="happy-radio-tv" tvg-name="happy-radio-tv-d71d33ec" tvg-chno="148" group-title="Музичні",Happy Radio TV
+https://tv.mediacp.eu:8081/happyradio/index.m3u8
 #EXTINF:-1 tvg-id="nadia" tvg-name="nadia-ea9ea430" tvg-chno="149" tvg-logo="https://iptvx.one/picons/nadia.png" group-title="Релігійні",Надія
 https://lowa8026-cmyk.github.io/Ukraine/Nadiya.m3u8
 #EXTINF:-1 tvg-id="nadia" tvg-name="nadia-62993a77" tvg-chno="149" tvg-logo="https://iptvx.one/picons/nadia.png" group-title="Релігійні" http-user-agent="curl/8.16.0",Надія
@@ -636,8 +612,6 @@ https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
 http://hls.xtvmedia.pp.ua/hls/trk1tv.m3u8
 #EXTINF:-1 tvg-id="trk-aleks" tvg-name="trk-aleks-1110fd93" tvg-chno="193" group-title="Регіональні",ТРК Алекс
 http://46.46.112.223/live/livestream1.m3u8
-#EXTINF:-1 tvg-id="chp-info" tvg-name="chp-info-7c5a992d" tvg-chno="194" group-title="Регіональні",ЧП Інфо
-http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
 #EXTINF:-1 tvg-id="chp-info" tvg-name="chp-info-c973c2e8" tvg-chno="194" group-title="Регіональні",ЧП Інфо
 http://lb1.macc.com.ua/life/magnolia_3/index.m3u8?bw986329639912.m3u8
 #EXTINF:-1 tvg-id="kherson-plius" tvg-name="kherson-plius-0e69e53e" tvg-chno="195" group-title="Регіональні",Херсон Плюс

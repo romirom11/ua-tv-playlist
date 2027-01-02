@@ -170,14 +170,6 @@
 "url": "https://langate.tv/promin/live_720/index.m3u8"
 },
 {
-"name": "ChP info (576p)",
-"tvg_id": "ChPinfo.ua@SD",
-"ua": null,
-"ref": null,
-"group": "News",
-"url": "http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8"
-},
-{
 "name": "Crimea 24 (576p)",
 "tvg_id": "Crimea24.ru@SD",
 "ua": null,
@@ -311,7 +303,7 @@
 "ua": null,
 "ref": null,
 "group": "Music",
-"url": "https://tv.mediacp.eu:8081/happyradio/index.m3u8"
+"url": "https://tv.happyradio.fm/live/index.m3u8"
 },
 {
 "name": "Herson Plyus (576p)",
@@ -320,30 +312,6 @@
 "ref": null,
 "group": "General",
 "url": "http://46.175.163.130/ks_plus/index.m3u8"
-},
-{
-"name": "History2 Ukraine (360p)",
-"tvg_id": "History2Ukraine.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Documentary",
-"url": "http://dtv.vol.net.ua/H2-HD/index.m3u8"
-},
-{
-"name": "History Ukraine",
-"tvg_id": "HistoryUkraine.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Documentary",
-"url": "http://dtv.vol.net.ua/History_HD/index.m3u8"
-},
-{
-"name": "Hollywood Ukraine (576p)",
-"tvg_id": "HollywoodUkraine.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Movies",
-"url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"
 },
 {
 "name": "Hope Channel Ukraine",
@@ -466,14 +434,6 @@
 "url": "http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84"
 },
 {
-"name": "M1 (Ukraine) (1080p)",
-"tvg_id": "M1.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Music",
-"url": "http://dtv.vol.net.ua/M1-HD/index.m3u8"
-},
-{
 "name": "Maincast Sport",
 "tvg_id": "MaincastSport.ua@SD",
 "ua": null,
@@ -482,12 +442,12 @@
 "url": "srt://87.245.216.208:5001"
 },
 {
-"name": "Mega (Ukraine) (1080p)",
+"name": "Mega (Ukraine) (720p)",
 "tvg_id": "Mega.ua@SD",
 "ua": null,
 "ref": null,
 "group": "Undefined",
-"url": "http://dtv.vol.net.ua/MEGA_HD/index.m3u8"
+"url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8"
 },
 {
 "name": "Megogo Music",
@@ -554,12 +514,12 @@
 "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8"
 },
 {
-"name": "National Geographic Wild (Ukraine) (1080p)",
+"name": "National Geographic Wild (Ukraine) (720p)",
 "tvg_id": "NationalGeographicWild.ua@SD",
-"ua": null,
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
 "ref": null,
 "group": "Documentary",
-"url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
+"url": "http://46.32.176.50/natgeowild/index.m3u8"
 },
 {
 "name": "Novorossiya TV (1080p) [Geo-blocked]",
@@ -624,14 +584,6 @@
 "ref": null,
 "group": "News",
 "url": "http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8"
-},
-{
-"name": "One Planet (1080p)",
-"tvg_id": "OnePlanet.ua@SD",
-"ua": null,
-"ref": null,
-"group": "General",
-"url": "http://dtv.vol.net.ua/OnePlanet/index.m3u8"
 },
 {
 "name": "Oplot TV (1080p) [Geo-blocked]",
@@ -730,14 +682,6 @@
 "url": "http://138.201.201.47/playlist.php?id=pravda_lviv"
 },
 {
-"name": "Prokino (360p)",
-"tvg_id": "Prokino.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Movies",
-"url": "http://dtv.vol.net.ua/ProKino/index.m3u8"
-},
-{
 "name": "PTV (Ukraine) (720p)",
 "tvg_id": "PTV.ua@SD",
 "ua": null,
@@ -824,14 +768,6 @@
 "ref": null,
 "group": "Entertainment",
 "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8"
-},
-{
-"name": "Super+ (360p)",
-"tvg_id": "SuperPlus.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Entertainment;General",
-"url": "http://dtv.vol.net.ua/super_plus/index.m3u8"
 },
 {
 "name": "Suspilne. Cherkasy [Geo-blocked]",
@@ -1154,28 +1090,12 @@
 "url": "http://194.213.121.1:4321/udp/228.0.0.42:1234"
 },
 {
-"name": "UPL.TV",
-"tvg_id": "UPLTV.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Sports",
-"url": "http://dtv.vol.net.ua/UPL-TV/index.m3u8"
-},
-{
 "name": "Viasat Epic Drama Ukraine (576p)",
 "tvg_id": "ViasatEpicDrama.uk@Ukraine",
 "ua": null,
 "ref": null,
 "group": "Series",
 "url": "http://195.189.60.253/118/index.m3u8"
-},
-{
-"name": "Viasat Explore (Ukraine) (576p)",
-"tvg_id": "ViasatExplore.ua@SD",
-"ua": null,
-"ref": null,
-"group": "Undefined",
-"url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8"
 },
 {
 "name": "Viasat Kino (Ukraine)",
